@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LiveFit Fitness Studio | Premium Gym in Chennai – Karapakkam & Kelambakkam</title>
+  <meta name="description" content="LiveFit Fitness Studio – Chennai's elite transformation gym. Certified trainers, imported equipment, fat loss, muscle gain & personal training in Karapakkam & Kelambakkam." />
+  <meta name="keywords" content="gym in Chennai, fitness studio Chennai, premium gym Karapakkam, gym Kelambakkam, personal training Chennai, body transformation Chennai, LiveFit" />
+  <meta property="og:title" content="LiveFit Fitness Studio | Premium Gym in Chennai" />
+  <meta property="og:description" content="Transform your body at Chennai's most elite fitness studio. 2 branches – Karapakkam & Kelambakkam." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- FREE TRIAL POPUP -->
+  <div id="trialPopup" class="popup-overlay" role="dialog" aria-modal="true" aria-label="Free Trial Popup">
+    <div class="popup-box">
+      <button class="popup-close" id="popupClose" aria-label="Close popup">&times;</button>
+      <div class="popup-badge">🔥 LIMITED OFFER</div>
+      <h2 class="popup-title">Get Your <span class="red">FREE</span> Trial</h2>
+      <p class="popup-sub">Experience Chennai's most premium fitness studio – absolutely free.</p>
+      <form class="popup-form" id="trialForm" novalidate>
+        <input type="text" id="trialName" placeholder="Your Name" required autocomplete="name" />
+        <input type="tel" id="trialPhone" placeholder="Phone Number" required autocomplete="tel" />
+        <select id="trialBranch">
+          <option value="">Select Branch</option>
+          <option value="Karapakkam">Karapakkam</option>
+          <option value="Kelambakkam">Kelambakkam</option>
+        </select>
+        <button type="submit" class="btn-primary" id="trialSubmit">Book My Free Trial</button>
+      </form>
+      <p class="popup-note">No credit card required. We'll call within 24 hours.</p>
+    </div>
+  </div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="LiveFit Home">
+        <span class="logo-lf">LIVE<span class="red">FIT</span></span>
+        <span class="logo-sub">FITNESS STUDIO</span>
+      </a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#branches" class="nav-link">Branches</a></li>
+        <li><a href="#membership" class="nav-link">Membership</a></li>
+        <li><a href="#transformations" class="nav-link">Results</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#" class="btn-nav" id="navTrialBtn">Free Trial</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-video-wrap">
+      <!-- Hero background image with cinematic effects as fallback -->
+      <div class="hero-img-bg" style="background-image:url('images/hero_bg.png')"></div>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content hero-animate">
+      <h1 class="hero-title">
+        Transform<br/>Your Body.<br/><span class="hero-highlight">Elevate Your Life.</span>
+      </h1>
+      <p class="hero-sub">Premium Fitness Experience | Karapakkam &amp; Kelambakkam</p>
+      <div class="hero-cta">
+        <a href="#" class="btn-primary" id="heroTrialBtn">Join Today</a>
+        <a href="#" class="btn-outline" id="heroBookBtn">Book Free Trial</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-num" data-target="5">0</span><span class="hstat-plus">+</span><span class="hstat-label">Years</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num" data-target="30">0</span><span class="hstat-plus">+</span><span class="hstat-label">Champions</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num" data-target="20">0</span><span class="hstat-plus">+</span><span class="hstat-label">Coaches</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num" data-target="200">0</span><span class="hstat-plus">+</span><span class="hstat-label">Members</span></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-arrow" aria-label="Scroll down">
+      <div class="scroll-arrow-inner"><i class="fa-solid fa-chevron-down"></i></div>
+    </a>
+  </section>
+
+  <!-- WHY LIVEFIT -->
+  <section class="why-section" id="about" aria-label="Why LiveFit">
+    <div class="section-container">
+      <div class="section-tag reveal">WHY LIVEFIT?</div>
+      <h2 class="section-title reveal">Chennai's <span class="red">Most Serious</span><br/>Fitness Studio</h2>
+      <p class="section-sub reveal">At LiveFit, we believe fitness is more than just lifting weights — it's about building a stronger, healthier you. From beginners to seasoned athletes, we're here every step of the way.</p>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Certified Trainers</h3>
+          <p>Our expert coaches hold nationally and internationally recognized certifications. Your form, progress, and safety — always in elite hands.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <h3>Latest Imported Equipment</h3>
+          <p>Train on state-of-the-art imported machines — from power racks to cable stations. Equipment that matches any premium gym worldwide.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>Customized Programs</h3>
+          <p>No cookie-cutter routines. Every member gets a program designed around their body, goals, and lifestyle for maximum results.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <h3>Body Transformation Experts</h3>
+          <p>30+ bodybuilding champions coached. Whether it's fat loss, muscle gain, or a full physique overhaul — we deliver real transformations.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>Friendly Community</h3>
+          <p>A high-energy, motivating community that pushes you to show up every day. Fitness is better when you're part of something bigger.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>2 Premium Branches</h3>
+          <p>Conveniently located in Karapakkam and Kelambakkam — covering South Chennai's fastest-growing fitness community.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs-section" id="programs" aria-label="Programs">
+    <div class="section-container">
+      <div class="section-tag reveal">WHAT WE OFFER</div>
+      <h2 class="section-title reveal">Elite <span class="red">Training</span> Programs</h2>
+      <p class="section-sub reveal">Scientifically designed programs built for real results — from shredding fat to building championship physiques.</p>
+      <div class="programs-grid">
+        <div class="program-card reveal" style="--i:1">
+          <div class="program-image" style="background: linear-gradient(135deg, #1a0000 0%, #3d0000 100%);">
+            <i class="fa-solid fa-fire program-icon"></i>
+          </div>
+          <div class="program-body">
+            <h3>Fat Loss</h3>
+            <p>Science-backed cardio and resistance training protocols proven to torch fat while preserving muscle mass.</p>
+            <a href="#" class="program-link" data-program="Fat Loss">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="program-card reveal" style="--i:2">
+          <div class="program-image" style="background: linear-gradient(135deg, #0a0a1a 0%, #001529 100%);">
+            <i class="fa-solid fa-dumbbell program-icon"></i>
+          </div>
+          <div class="program-body">
+            <h3>Muscle Gain</h3>
+            <p>Hypertrophy-focused progressive overload training with periodization for maximum lean muscle building.</p>
+            <a href="#" class="program-link" data-program="Muscle Gain">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="program-card reveal" style="--i:3">
+          <div class="program-image" style="background: linear-gradient(135deg, #0d0a00 0%, #2b1a00 100%);">
+            <i class="fa-solid fa-shield-halved program-icon"></i>
+          </div>
+          <div class="program-body">
+            <h3>Strength Training</h3>
+            <p>Build raw, functional strength with powerlifting fundamentals — squats, deadlifts, bench, and Olympic lifts.</p>
+            <a href="#" class="program-link" data-program="Strength Training">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="program-card reveal" style="--i:4">
+          <div class="program-image" style="background: linear-gradient(135deg, #001a0a 0%, #002614 100%);">
+            <i class="fa-solid fa-person-running program-icon"></i>
+          </div>
+          <div class="program-body">
+            <h3>Personal Training</h3>
+            <p>1-on-1 dedicated coaching sessions — fully customized plans, nutritional guidance, and constant accountability.</p>
+            <a href="#" class="program-link" data-program="Personal Training">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="program-card reveal" style="--i:5">
+          <div class="program-image" style="background: linear-gradient(135deg, #1a001a 0%, #290029 100%);">
+            <i class="fa-solid fa-venus program-icon"></i>
+          </div>
+          <div class="program-body">
+            <h3>Women's Fitness</h3>
+            <p>Specially designed programs for women — toning, weight loss, posture correction, and hormonal health optimization.</p>
+            <a href="#" class="program-link" data-program="Women's Fitness">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="program-card reveal" style="--i:6">
+          <div class="program-image" style="background: linear-gradient(135deg, #001a1a 0%, #003333 100%);">
+            <i class="fa-solid fa-bolt program-icon"></i>
+          </div>
+          <div class="program-body">
+            <h3>Functional Training</h3>
+            <p>Multi-plane movement training that builds athletic performance, mobility, and real-world strength.</p>
+            <a href="#" class="program-link" data-program="Functional Training">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="program-card reveal" style="--i:7">
+          <div class="program-image" style="background: linear-gradient(135deg, #1a0a00 0%, #2e1500 100%);">
+            <i class="fa-solid fa-heart-pulse program-icon"></i>
+          </div>
+          <div class="program-body">
+            <h3>Cardio</h3>
+            <p>High and low intensity cardio options — treadmill, cycling, rowing, HIIT circuits — for peak cardiovascular health.</p>
+            <a href="#" class="program-link" data-program="Cardio">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="program-card program-cta-card reveal" style="--i:8">
+          <div class="program-cta-inner">
+            <i class="fa-solid fa-star program-icon-lg"></i>
+            <h3>Not Sure Which Program?</h3>
+            <p>Get a free consultation with our expert trainers and we'll design the perfect plan for your goals.</p>
+            <a href="#" class="btn-primary" id="programConsultBtn">Get Free Consultation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section class="stats-band" aria-label="Statistics">
+    <div class="stats-band-inner">
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Years of Excellence</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Bodybuilding Champions</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="20">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Dedicated Coaches</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="200">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Happy Members</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="85">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">5-Star Reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANCHES -->
+  <section class="branches-section" id="branches" aria-label="Branches">
+    <div class="section-container">
+      <div class="section-tag reveal">OUR LOCATIONS</div>
+      <h2 class="section-title reveal">Two <span class="red">Premium</span> Branches<br/>Across Chennai</h2>
+      <p class="section-sub reveal">World-class facilities available in South Chennai's key hubs — choose your nearest location and start your transformation today.</p>
+      <div class="branches-grid">
+
+        <div class="branch-card reveal">
+          <div class="branch-image-wrap">
+            <img src="images/hero_bg.png" alt="LiveFit Karapakkam gym interior" class="branch-img" loading="lazy" />
+            <div class="branch-badge">Branch 01</div>
+          </div>
+          <div class="branch-body">
+            <h3 class="branch-name">Karapakkam</h3>
+            <p class="branch-sub">LiveFit Fitness Studio – Karapakkam</p>
+            <div class="branch-detail">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Karapakkam, Chennai – 600042, Tamil Nadu</span>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-solid fa-clock"></i>
+              <span>Mon–Sat: 5:30 AM – 10:00 PM &nbsp;|&nbsp; Sun: 6:00 AM – 12:00 PM</span>
+            </div>
+            <div class="branch-actions">
+              <a href="tel:+918939646255" class="branch-btn call" aria-label="Call Karapakkam Branch">
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+              <a href="https://wa.me/918939646255?text=Hi!%20I'm%20interested%20in%20joining%20LiveFit%20Karapakkam." target="_blank" rel="noopener" class="branch-btn whatsapp" aria-label="WhatsApp Karapakkam">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+              </a>
+              <a href="https://maps.google.com/?q=LiveFit+Fitness+Studio+Karapakkam+Chennai" target="_blank" rel="noopener" class="branch-btn maps" aria-label="Get directions to Karapakkam">
+                <i class="fa-brands fa-google"></i> Directions
+              </a>
+            </div>
+            <a href="#" class="btn-outline branch-enquire" data-branch="Karapakkam">Enquire at This Branch</a>
+          </div>
+        </div>
+
+        <div class="branch-card reveal">
+          <div class="branch-image-wrap">
+            <img src="images/gym_equipment.png" alt="LiveFit Kelambakkam gym interior" class="branch-img" loading="lazy" />
+            <div class="branch-badge">Branch 02</div>
+          </div>
+          <div class="branch-body">
+            <h3 class="branch-name">Kelambakkam</h3>
+            <p class="branch-sub">LiveFit Fitness Studio – Kelambakkam</p>
+            <div class="branch-detail">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Kelambakkam, Chennai – 600096, Tamil Nadu</span>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-solid fa-clock"></i>
+              <span>Mon–Sat: 5:30 AM – 10:00 PM &nbsp;|&nbsp; Sun: 6:00 AM – 12:00 PM</span>
+            </div>
+            <div class="branch-actions">
+              <a href="tel:+918939646255" class="branch-btn call" aria-label="Call Kelambakkam Branch">
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+              <a href="https://wa.me/918939646255?text=Hi!%20I'm%20interested%20in%20joining%20LiveFit%20Kelambakkam." target="_blank" rel="noopener" class="branch-btn whatsapp" aria-label="WhatsApp Kelambakkam">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+              </a>
+              <a href="https://maps.google.com/?q=LiveFit+Fitness+Studio+Kelambakkam+Chennai" target="_blank" rel="noopener" class="branch-btn maps" aria-label="Get directions to Kelambakkam">
+                <i class="fa-brands fa-google"></i> Directions
+              </a>
+            </div>
+            <a href="#" class="btn-outline branch-enquire" data-branch="Kelambakkam">Enquire at This Branch</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP -->
+  <section class="membership-section" id="membership" aria-label="Membership Plans">
+    <div class="section-container">
+      <div class="section-tag reveal">JOIN US</div>
+      <h2 class="section-title reveal">Membership <span class="red">Plans</span></h2>
+      <p class="section-sub reveal">Flexible plans that fit your lifestyle and goals. All plans include access to certified trainers and premium equipment.</p>
+      <div class="membership-grid">
+        <div class="membership-card reveal">
+          <div class="membership-header">
+            <span class="membership-tag">Starter</span>
+            <h3>Monthly</h3>
+            <div class="membership-price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">1,499</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="membership-features">
+            <li><i class="fa-solid fa-check"></i> Full Gym Access</li>
+            <li><i class="fa-solid fa-check"></i> Group Classes</li>
+            <li><i class="fa-solid fa-check"></i> Trainer Supervision</li>
+            <li><i class="fa-solid fa-check"></i> Locker Facility</li>
+            <li class="mf-muted"><i class="fa-solid fa-xmark"></i> Personal Training</li>
+            <li class="mf-muted"><i class="fa-solid fa-xmark"></i> Diet Consultation</li>
+          </ul>
+          <a href="#" class="btn-outline membership-btn" data-plan="Monthly">Get Started</a>
+        </div>
+        <div class="membership-card featured reveal">
+          <div class="membership-popular">⭐ MOST POPULAR</div>
+          <div class="membership-header">
+            <span class="membership-tag">Best Value</span>
+            <h3>Quarterly</h3>
+            <div class="membership-price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">3,999</span>
+              <span class="price-period">/3 months</span>
+            </div>
+          </div>
+          <ul class="membership-features">
+            <li><i class="fa-solid fa-check"></i> Full Gym Access</li>
+            <li><i class="fa-solid fa-check"></i> Group Classes</li>
+            <li><i class="fa-solid fa-check"></i> Trainer Supervision</li>
+            <li><i class="fa-solid fa-check"></i> Locker Facility</li>
+            <li><i class="fa-solid fa-check"></i> 2 Personal Training/month</li>
+            <li><i class="fa-solid fa-check"></i> Diet Consultation</li>
+          </ul>
+          <a href="#" class="btn-primary membership-btn" data-plan="Quarterly">Get Started</a>
+        </div>
+        <div class="membership-card reveal">
+          <div class="membership-header">
+            <span class="membership-tag">Elite</span>
+            <h3>Annual</h3>
+            <div class="membership-price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">12,999</span>
+              <span class="price-period">/year</span>
+            </div>
+          </div>
+          <ul class="membership-features">
+            <li><i class="fa-solid fa-check"></i> Full Gym Access</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited Group Classes</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated Trainer</li>
+            <li><i class="fa-solid fa-check"></i> Locker Facility</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited Personal Training</li>
+            <li><i class="fa-solid fa-check"></i> Full Nutrition Program</li>
+          </ul>
+          <a href="#" class="btn-outline membership-btn" data-plan="Annual">Get Started</a>
+        </div>
+      </div>
+      <p class="membership-note reveal">* Prices are indicative. Contact your nearest branch for exact pricing and current offers.</p>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATIONS -->
+  <section class="transformations-section" id="transformations" aria-label="Real Transformations">
+    <div class="section-container">
+      <div class="section-tag reveal">REAL RESULTS</div>
+      <h2 class="section-title reveal">Real People.<br/><span class="red">Real Transformations.</span></h2>
+      <p class="section-sub reveal">Every rep, every set, every drop of sweat — these results prove what's possible inside LiveFit Fitness Studio.</p>
+
+      <div class="transform-grid">
+
+        <div class="tr-card reveal">
+          <div class="tr-image-wrap">
+            <img src="images/transformation.png" alt="Body transformation result at LiveFit" class="tr-image" loading="lazy" />
+            <div class="tr-badge"><i class="fa-solid fa-fire"></i> Fat Loss</div>
+          </div>
+          <div class="tr-body">
+            <div class="tr-result">
+              <span class="tr-metric">−18 kg</span>
+              <span class="tr-period">4 months</span>
+            </div>
+            <h4 class="tr-name">Karthik R.</h4>
+            <p class="tr-branch"><i class="fa-solid fa-location-dot"></i> Karapakkam Branch</p>
+            <p class="tr-quote">"I never thought I'd hit this milestone. LiveFit's personalized fat loss plan and constant trainer support made it happen."</p>
+            <div class="tr-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="tr-card tr-featured reveal">
+          <div class="tr-image-wrap">
+            <img src="images/gym_equipment.png" alt="Muscle gain transformation at LiveFit" class="tr-image" loading="lazy" />
+            <div class="tr-badge"><i class="fa-solid fa-dumbbell"></i> Muscle Gain</div>
+          </div>
+          <div class="tr-body">
+            <div class="tr-result">
+              <span class="tr-metric">+12 kg</span>
+              <span class="tr-period">6 months</span>
+            </div>
+            <h4 class="tr-name">Arjun M.</h4>
+            <p class="tr-branch"><i class="fa-solid fa-location-dot"></i> Kelambakkam Branch</p>
+            <p class="tr-quote">"Complete physique overhaul with the personal training program. Surya anna literally redesigned my body from scratch."</p>
+            <div class="tr-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="tr-card reveal">
+          <div class="tr-image-wrap">
+            <img src="images/hero_bg.png" alt="Women's fitness transformation at LiveFit" class="tr-image" loading="lazy" />
+            <div class="tr-badge"><i class="fa-solid fa-venus"></i> Women's Fitness</div>
+          </div>
+          <div class="tr-body">
+            <div class="tr-result">
+              <span class="tr-metric">−15 kg</span>
+              <span class="tr-period">3 months</span>
+            </div>
+            <h4 class="tr-name">Priya S.</h4>
+            <p class="tr-branch"><i class="fa-solid fa-location-dot"></i> Karapakkam Branch</p>
+            <p class="tr-quote">"The women's program is specially crafted. No judgment, just results. Lost 15 kg and gained so much confidence!"</p>
+            <div class="tr-stars">★★★★★</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="transform-cta reveal">
+        <p>Join <strong>200+ members</strong> who have already transformed their bodies at LiveFit.</p>
+        <a href="#" class="btn-primary" id="transformTrialBtn">Start Your Transformation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section class="trainers-section" id="trainers" aria-label="Our Trainers">
+    <div class="section-container">
+      <div class="section-tag reveal">THE TEAM</div>
+      <h2 class="section-title reveal">Meet Your <span class="red">Coaches</span></h2>
+      <p class="section-sub reveal">Certified, passionate, and results-driven — our coaches have built 30+ champions and transformed hundreds of lives.</p>
+      <div class="trainers-grid">
+        <div class="trainer-card reveal">
+          <div class="trainer-img-wrap">
+            <img src="images/trainer1.png" alt="Head Trainer – LiveFit Fitness Studio" class="trainer-img" loading="lazy" />
+            <div class="trainer-social">
+              <a href="https://www.instagram.com/livefitfitnessstudio/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://wa.me/918939646255" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Praveen Kumar</h3>
+            <span class="trainer-role">Head Trainer &amp; Founder</span>
+            <p>10+ years of experience. National-level bodybuilding competitor. Specialist in physique transformation and strength coaching.</p>
+            <div class="trainer-certs">
+              <span>CPT Certified</span>
+              <span>Nutrition Coach</span>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-card reveal">
+          <div class="trainer-img-wrap">
+            <img src="images/trainer2.png" alt="Women's Fitness Trainer – LiveFit" class="trainer-img" loading="lazy" />
+            <div class="trainer-social">
+              <a href="https://www.instagram.com/livefitfitnessstudio/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://wa.me/918939646255" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Divya Lakshmi</h3>
+            <span class="trainer-role">Women's Fitness Specialist</span>
+            <p>7+ years specializing in women's strength and toning. Expert in hormonal health, PCOS-friendly training, and fat loss protocols.</p>
+            <div class="trainer-certs">
+              <span>ISSA Certified</span>
+              <span>Zumba Instructor</span>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-card reveal">
+          <div class="trainer-img-wrap">
+            <img src="images/trainer3.png" alt="Strength Coach – LiveFit" class="trainer-img" loading="lazy" />
+            <div class="trainer-social">
+              <a href="https://www.instagram.com/livefitfitnessstudio/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://wa.me/918939646255" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Surya Raj</h3>
+            <span class="trainer-role">Strength &amp; Conditioning Coach</span>
+            <p>8+ years in powerlifting and functional strength. Trained athletes, bodybuilders, and everyday people looking to get stronger.</p>
+            <div class="trainer-certs">
+              <span>ACE Certified</span>
+              <span>CrossFit L2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section" id="testimonials" aria-label="Testimonials">
+    <div class="section-container">
+      <div class="section-tag reveal">MEMBER LOVE</div>
+      <h2 class="section-title reveal">What Our <span class="red">Members</span> Say</h2>
+      <div class="testimonials-track-wrap">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">"Excellent place. Trainers also Good. The atmosphere is motivating and the equipment is top-class. Best gym I've ever been to in Chennai!"</p>
+            <div class="test-author">
+              <div class="test-avatar">R</div>
+              <div>
+                <strong>Rajesh S.</strong>
+                <span>Karapakkam Member</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">"Very friendly and experienced trainers and has good equipment. The personal training sessions completely changed my physique. Highly recommend!"</p>
+            <div class="test-author">
+              <div class="test-avatar">A</div>
+              <div>
+                <strong>Aditya Siddharda</strong>
+                <span>Kelambakkam Member</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">"Best gym in OMR. All facilities are there – good for ladies also. Most recommended gym in South Chennai. The coaches really push you to your limits!"</p>
+            <div class="test-author">
+              <div class="test-avatar">G</div>
+              <div>
+                <strong>Gethin</strong>
+                <span>Kelambakkam Member</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">"Lost 15kg in just 3 months with their fat loss program. The personalized diet plan + training combo is absolutely unbeatable. Life-changing experience!"</p>
+            <div class="test-author">
+              <div class="test-avatar">M</div>
+              <div>
+                <strong>Meena K.</strong>
+                <span>Karapakkam Member</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">"The trainers here actually care about your progress. They track your food, your lifts, and your recovery. It's 10x better than any gym I've visited in Chennai."</p>
+            <div class="test-author">
+              <div class="test-avatar">V</div>
+              <div>
+                <strong>Vijay T.</strong>
+                <span>Karapakkam Member</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">"Started as a complete beginner. In 6 months I can squat my bodyweight and deadlift double it. The strength program is phenomenal. LiveFit changed my life."</p>
+            <div class="test-author">
+              <div class="test-avatar">S</div>
+              <div>
+                <strong>Suresh P.</strong>
+                <span>Kelambakkam Member</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials-nav">
+        <button class="slider-btn" id="testPrev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn" id="testNext" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="google-rating reveal">
+        <i class="fa-brands fa-google"></i>
+        <span><strong>4.9/5</strong> Based on 85+ Google Reviews</span>
+        <a href="https://search.google.com/local/writereview?placeid=ChIJH8eNuIlmUjoRsYotiG7M8_I" target="_blank" rel="noopener" class="review-link">Leave a Review →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner" aria-label="Join CTA">
+    <div class="cta-bg-video">
+      <img src="images/hero_bg.png" alt="" aria-hidden="true" class="cta-bg-img" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="cta-content reveal">
+      <div class="section-tag" style="text-align:center;">JOIN NOW</div>
+      <h2 class="cta-title">Join Chennai's <span class="red">Fastest Growing</span><br/>Fitness Community</h2>
+      <p class="cta-sub">Over 200 members strong and growing every day. Your transformation starts with a single step — take it today.</p>
+      <div class="cta-actions">
+        <a href="#" class="btn-primary cta-trial-btn" id="ctaTrialBtn">Start With Free Trial</a>
+        <a href="tel:+918939646255" class="btn-ghost">
+          <i class="fa-solid fa-phone"></i> Call: +91 89396 46255
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact" aria-label="Contact Us">
+    <div class="section-container">
+      <div class="section-tag reveal">GET IN TOUCH</div>
+      <h2 class="section-title reveal">Let's Start Your<br/><span class="red">Journey Together</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Call / WhatsApp</strong>
+              <a href="tel:+918939646255">+91 89396 46255</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Email Us</strong>
+              <a href="mailto:livefitfitnessstudio@gmail.com">livefitfitnessstudio@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Karapakkam Branch</strong>
+              <span>Karapakkam, Chennai – 600042</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Kelambakkam Branch</strong>
+              <span>Kelambakkam, Chennai – 600096</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <strong>Gym Hours</strong>
+              <span>Mon–Sat: 5:30 AM – 10:00 PM<br/>Sunday: 6:00 AM – 12:00 PM</span>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://www.instagram.com/livefitfitnessstudio/" target="_blank" rel="noopener" class="social-btn instagram" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/918939646255" target="_blank" rel="noopener" class="social-btn whatsapp-s" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="mailto:livefitfitnessstudio@gmail.com" class="social-btn email-s" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-group">
+              <input type="text" id="contactName" name="name" placeholder="Your Full Name" required autocomplete="name" />
+              <label for="contactName">Full Name</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="contactPhone" name="phone" placeholder="Phone Number" required autocomplete="tel" />
+              <label for="contactPhone">Phone Number</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="contactEmail" name="email" placeholder="Email Address" autocomplete="email" />
+              <label for="contactEmail">Email (Optional)</label>
+            </div>
+            <div class="form-group">
+              <select id="contactBranch" name="branch">
+                <option value="">Preferred Branch</option>
+                <option value="Karapakkam">Karapakkam</option>
+                <option value="Kelambakkam">Kelambakkam</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <select id="contactProgram" name="program">
+                <option value="">Interested Program</option>
+                <option>Fat Loss</option>
+                <option>Muscle Gain</option>
+                <option>Strength Training</option>
+                <option>Personal Training</option>
+                <option>Women's Fitness</option>
+                <option>Functional Training</option>
+                <option>Cardio</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea id="contactMsg" name="message" placeholder="Your Message (optional)" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width" id="contactSubmit">Send Message</button>
+            <div class="form-success" id="contactSuccess" aria-live="polite" style="display:none;">
+              ✅ Message sent! We'll contact you within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+      <!-- Maps -->
+      <div class="maps-grid reveal">
+        <div class="map-embed-wrap">
+          <h4>📍 Karapakkam Branch</h4>
+          <div class="map-placeholder">
+            <a href="https://maps.google.com/?q=LiveFit+Fitness+Studio+Karapakkam+Chennai" target="_blank" rel="noopener" class="map-open-btn">
+              <i class="fa-brands fa-google"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+        <div class="map-embed-wrap">
+          <h4>📍 Kelambakkam Branch</h4>
+          <div class="map-placeholder">
+            <a href="https://maps.google.com/?q=LiveFit+Fitness+Studio+Kelambakkam+Chennai" target="_blank" rel="noopener" class="map-open-btn">
+              <i class="fa-brands fa-google"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="foot-logo">LIVE<span class="red">FIT</span></div>
+        <p>Chennai's elite transformation gym. Certified trainers, imported equipment, real results. Join the LiveFit family today.</p>
+        <div class="foot-socials">
+          <a href="https://www.instagram.com/livefitfitnessstudio/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/918939646255" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="mailto:livefitfitnessstudio@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+918939646255" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#branches">Branches</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#transformations">Results</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Our Branches</h5>
+        <ul>
+          <li><a href="#branches">LiveFit Karapakkam</a></li>
+          <li><a href="#branches">LiveFit Kelambakkam</a></li>
+        </ul>
+        <h5 style="margin-top:1.5rem;">Programs</h5>
+        <ul>
+          <li><a href="#programs">Fat Loss</a></li>
+          <li><a href="#programs">Muscle Gain</a></li>
+          <li><a href="#programs">Strength Training</a></li>
+          <li><a href="#programs">Personal Training</a></li>
+          <li><a href="#programs">Women's Fitness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact Us</h5>
+        <ul class="foot-contact">
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+918939646255">+91 89396 46255</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:livefitfitnessstudio@gmail.com">livefitfitnessstudio@gmail.com</a></li>
+          <li><i class="fa-solid fa-location-dot"></i> Karapakkam, Chennai 600042</li>
+          <li><i class="fa-solid fa-location-dot"></i> Kelambakkam, Chennai 600096</li>
+          <li><i class="fa-solid fa-clock"></i> Mon–Sat: 5:30AM – 10PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 LiveFit Fitness Studio. All rights reserved. | Chennai, Tamil Nadu</p>
+      <p>Designed with ❤️ for serious fitness people.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/918939646255?text=Hi!%20I'm%20interested%20in%20joining%20LiveFit%20Fitness%20Studio." target="_blank" rel="noopener" class="float-whatsapp" id="floatWA" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="float-wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
